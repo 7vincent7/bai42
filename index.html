@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Đoàn Thanh niên Cộng sản Hồ Chí Minh</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #9face6);
+            min-height: 100vh;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        .author {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        /* ===== MỤC LỚN ===== */
+        .main-btn {
+            width: 100%;
+            padding: 14px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 8px;
+            background: #6c63ff;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: left;
+        }
+
+        .main-content {
+            display: none;
+            padding: 15px;
+            border-left: 4px solid #6c63ff;
+            margin-bottom: 10px;
+        }
+
+        /* ===== MỤC NHỎ ===== */
+        .sub-btn {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: none;
+            border-radius: 6px;
+            background: #f0f0f0;
+            cursor: pointer;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .sub-content {
+            display: none;
+            padding: 10px 15px;
+            margin-left: 15px;
+            border-left: 3px solid #ccc;
+        }
+
+        /* ===== MỤC RẤT NHỎ (CHI TIẾT) ===== */
+        .detail {
+            margin-top: 8px;
+            padding: 10px;
+            background: #fafafa;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>📚 Đoàn Thanh niên Cộng sản Hồ Chí Minh</h2>
+    <div class="author">Tác giả: <strong>2/ Nguyễn Đình Linh</strong></div>
+
+    <!-- ===== MỤC 1 ===== -->
+<button class="main-btn" onclick="toggle('main1')">▶ Mục 1: Khái niệm Đoàn Thanh niên Cộng sản Hồ Chí Minh</button>
+<div id="main1" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub1-1')">➤ Mục 1.1: Định nghĩa Đoàn Thanh niên Cộng sản Hồ Chí Minh</button>
+    <div id="sub1-1" class="sub-content">
+        <div class="detail">
+            Đoàn Thanh niên Cộng sản Hồ Chí Minh là tổ chức chính trị – xã hội của thanh niên Việt Nam do Đảng Cộng sản Việt Nam sáng lập, lãnh đạo và rèn luyện.<br>
+            Đoàn tập hợp những thanh niên tiên tiến, phấn đấu vì mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội, vì mục tiêu “dân giàu, nước mạnh, dân chủ, công bằng, văn minh”.<br>
+            Đây là lực lượng kế cận tin cậy của Đảng, đồng thời là môi trường quan trọng để giáo dục, bồi dưỡng và phát huy vai trò của thế hệ trẻ trong sự nghiệp xây dựng và bảo vệ Tổ quốc.<br>
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-2')">➤ Mục 1.2: Vị trí của Đoàn trong hệ thống chính trị Việt Nam</button>
+    <div id="sub1-2" class="sub-content">
+        <div class="detail">
+            Đoàn Thanh niên Cộng sản Hồ Chí Minh là một thành viên quan trọng của hệ thống chính trị nước Cộng hòa xã hội chủ nghĩa Việt Nam.<br>
+            Đoàn hoạt động dưới sự lãnh đạo trực tiếp và toàn diện của Đảng Cộng sản Việt Nam, đồng thời phối hợp chặt chẽ với Nhà nước, Mặt trận Tổ quốc và các tổ chức chính trị – xã hội khác.<br>
+            Tổ chức giữ vai trò nòng cốt chính trị trong phong trào thanh niên và trong các tổ chức thanh niên Việt Nam.<br>
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-3')">➤ Mục 1.3: Tính chất của tổ chức Đoàn</button>
+    <div id="sub1-3" class="sub-content">
+        <div class="detail">
+            Đoàn mang tính cách mạng và tiên phong của tuổi trẻ Việt Nam.<br>
+            Là “trường học xã hội chủ nghĩa của thanh niên”, nơi đoàn viên được rèn luyện lý tưởng, đạo đức, lối sống, ý thức công dân và tinh thần trách nhiệm đối với xã hội.<br>
+            Hoạt động của Đoàn hướng tới lợi ích chính đáng của thanh niên, đồng thời góp phần thực hiện các nhiệm vụ chính trị của đất nước trong từng giai đoạn phát triển.<br>
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-4')">➤ Mục 1.4: Chức năng cơ bản của Đoàn</button>
+    <div id="sub1-4" class="sub-content">
+        <div class="detail">
+            Đại diện chăm lo và bảo vệ quyền, lợi ích hợp pháp, chính đáng của thanh thiếu nhi.<br>
+            Tổ chức các phong trào hành động cách mạng nhằm phát huy vai trò xung kích, sáng tạo của thanh niên trong học tập, lao động, nghiên cứu khoa học, chuyển đổi số và hội nhập quốc tế.<br>
+            Tham gia xây dựng Đảng và hệ thống chính trị; giới thiệu đoàn viên ưu tú cho Đảng xem xét kết nạp.<br>
+            Phụ trách Đội Thiếu niên Tiền phong Hồ Chí Minh, góp phần đào tạo thế hệ trẻ kế tục sự nghiệp cách mạng.<br>
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-5')">➤ Mục 1.5: Đối tượng và nguyên tắc tổ chức</button>
+    <div id="sub1-5" class="sub-content">
+        <div class="detail">
+            Đoàn kết nạp thanh niên Việt Nam từ đủ 16 đến 30 tuổi có lý tưởng, đạo đức tốt và tự nguyện phấn đấu theo mục tiêu của tổ chức.<br>
+            Đoàn được tổ chức và hoạt động theo nguyên tắc tập trung dân chủ, bảo đảm sự thống nhất về ý chí và hành động trong toàn hệ thống.<br>
+            Cơ cấu tổ chức được xây dựng từ Trung ương đến cơ sở, phù hợp với đặc điểm thanh niên trong các địa bàn dân cư, trường học, lực lượng vũ trang và doanh nghiệp.<br>
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub1-6')">➤ Mục 1.6: Vai trò của Đoàn trong giai đoạn hiện nay</button>
+    <div id="sub1-6" class="sub-content">
+        <div class="detail">
+            Trong bối cảnh đất nước đẩy mạnh công nghiệp hóa, hiện đại hóa và chuyển đổi số, Đoàn tiếp tục phát huy vai trò là lực lượng xung kích trên các lĩnh vực phát triển kinh tế – xã hội.<br>
+            Thanh niên được khuyến khích đổi mới sáng tạo, khởi nghiệp, làm chủ khoa học – công nghệ và nâng cao năng lực hội nhập quốc tế.<br>
+            Đồng thời, Đoàn góp phần xây dựng thế hệ thanh niên Việt Nam giàu lòng yêu nước, bản lĩnh chính trị vững vàng, có tri thức, sức khỏe và khát vọng phát triển đất nước phồn vinh, hạnh phúc.<br>
+        </div>
+    </div>
+
+</div>
+
+
+    <!-- ===== MỤC 2 ===== -->
+<button class="main-btn" onclick="toggle('main2')">▶ Mục 2. Chức năng cơ bản của Đoàn Thanh niên Cộng sản Hồ Chí Minh</button>
+<div id="main2" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub2-1')">➤ Mục 2.1. Đội dự bị tin cậy của Đảng Cộng sản Việt Nam</button>
+    <div id="sub2-1" class="sub-content">
+        <div class="detail">
+            Đoàn Thanh niên Cộng sản Hồ Chí Minh là đội dự bị tin cậy của Đảng Cộng sản Việt Nam, có nhiệm vụ thường xuyên bổ sung lực lượng trẻ có bản lĩnh chính trị, phẩm chất đạo đức và năng lực công tác cho Đảng.<br>
+            Đoàn tham gia phát hiện, bồi dưỡng, giới thiệu đoàn viên ưu tú để xem xét kết nạp vào Đảng, qua đó góp phần bảo đảm tính kế thừa và phát triển liên tục của hệ thống chính trị.<br>
+            Đồng thời, Đoàn tổ chức cho thanh niên phấn đấu vì mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội, góp phần thực hiện các nhiệm vụ xây dựng và bảo vệ Tổ quốc trong giai đoạn mới.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-2')">➤ Mục 2.2. Trường học xã hội chủ nghĩa của thanh niên</button>
+    <div id="sub2-2" class="sub-content">
+        <div class="detail">
+            Đoàn là môi trường giáo dục toàn diện cho thanh niên về lý tưởng cách mạng, đạo đức, lối sống, ý thức công dân và tinh thần thượng tôn pháp luật.<br>
+            Thông qua các phong trào hành động cách mạng, hoạt động tình nguyện, sáng tạo và khởi nghiệp, Đoàn giúp thanh niên rèn luyện kỹ năng, tác phong công nghiệp, khả năng hội nhập quốc tế và làm chủ khoa học – công nghệ.<br>
+            Đây cũng là nơi hình thành lớp thanh niên có tri thức, sức khỏe, hoài bão và trách nhiệm với cộng đồng, trở thành nguồn nhân lực chất lượng cho đất nước.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-3')">➤ Mục 2.3. Lực lượng xung kích cách mạng</button>
+    <div id="sub2-3" class="sub-content">
+        <div class="detail">
+            Đoàn giữ vai trò nòng cốt trong việc tổ chức và động viên thanh niên đi đầu trong công cuộc công nghiệp hóa, hiện đại hóa đất nước và chuyển đổi số quốc gia.<br>
+            Thanh niên được khuyến khích tham gia phát triển kinh tế – xã hội, bảo vệ môi trường, giữ gìn quốc phòng – an ninh và chủ quyền quốc gia.<br>
+            Trong mọi giai đoạn lịch sử cũng như hiện nay, Đoàn luôn phát huy tinh thần sáng tạo, dám nghĩ dám làm của tuổi trẻ để giải quyết những nhiệm vụ khó khăn, cấp bách của xã hội.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-4')">➤ Mục 2.4. Đại diện chăm lo và bảo vệ quyền lợi hợp pháp của thanh thiếu nhi</button>
+    <div id="sub2-4" class="sub-content">
+        <div class="detail">
+            Đoàn đại diện cho tiếng nói, nguyện vọng và quyền lợi chính đáng của thanh niên trong quá trình xây dựng chính sách và pháp luật liên quan đến thế hệ trẻ.<br>
+            Tổ chức phối hợp với các cơ quan nhà nước, Mặt trận Tổ quốc và các tổ chức xã hội để tạo môi trường học tập, lao động, giải trí lành mạnh; đồng thời hỗ trợ thanh niên lập thân, lập nghiệp.<br>
+            Ngoài ra, Đoàn còn tổ chức nhiều chương trình đồng hành với thanh niên trong học tập, nghề nghiệp, nâng cao thể chất và đời sống văn hóa.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub2-5')">➤ Mục 2.5. Phụ trách Đội Thiếu niên Tiền phong Hồ Chí Minh và phong trào thanh thiếu nhi</button>
+    <div id="sub2-5" class="sub-content">
+        <div class="detail">
+            Đoàn có trách nhiệm hướng dẫn, phụ trách Đội Thiếu niên Tiền phong Hồ Chí Minh, góp phần giáo dục thế hệ măng non trở thành những công dân tốt trong tương lai.<br>
+            Đồng thời, Đoàn giữ vai trò lực lượng nòng cốt chính trị trong các phong trào thanh niên và các tổ chức thanh niên Việt Nam, tăng cường đoàn kết, tập hợp rộng rãi các tầng lớp trẻ.<br>
+            Thông qua hợp tác quốc tế, Đoàn cũng phát triển quan hệ hữu nghị với các tổ chức thanh niên tiến bộ trên thế giới, góp phần thúc đẩy hòa bình, hợp tác và phát triển.
+        </div>
+    </div>
+
+</div>
+
+    <!-- ===== MỤC 3 ===== -->
+<button class="main-btn" onclick="toggle('main3')">▶ Mục 3. Tính chất cơ bản của Đoàn Thanh niên Cộng sản Hồ Chí Minh</button>
+<div id="main3" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub3-1')">➤ Mục 3.1. Tính chính trị</button>
+    <div id="sub3-1" class="sub-content">
+        <div class="detail">
+            Đoàn Thanh niên Cộng sản Hồ Chí Minh là một tổ chức chính trị – xã hội của thanh niên Việt Nam, đặt dưới sự lãnh đạo trực tiếp và toàn diện của Đảng Cộng sản Việt Nam.<br>
+            Tính chính trị của Đoàn thể hiện ở việc kiên định mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội, trung thành với nền tảng tư tưởng của Đảng là Chủ nghĩa Mác – Lênin và Tư tưởng Hồ Chí Minh.<br>
+            Đoàn có trách nhiệm tuyên truyền, giáo dục đoàn viên và thanh niên chấp hành chủ trương của Đảng, chính sách và pháp luật của Nhà nước, đồng thời tích cực tham gia xây dựng hệ thống chính trị vững mạnh.<br>
+            Trong bối cảnh hiện nay, tính chính trị còn được thể hiện qua vai trò của thanh niên trong công cuộc chuyển đổi số, phát triển kinh tế tri thức, bảo vệ chủ quyền quốc gia và hội nhập quốc tế.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub3-2')">➤ Mục 3.2. Tính tiên tiến và cách mạng</button>
+    <div id="sub3-2" class="sub-content">
+        <div class="detail">
+            Đoàn là tổ chức tập hợp những thanh niên ưu tú, giàu lý tưởng, có tinh thần xung kích, sáng tạo và sẵn sàng đảm nhận những nhiệm vụ mới, khó của đất nước.<br>
+            Tính tiên tiến thể hiện ở việc Đoàn luôn khuyến khích thanh niên đi đầu trong học tập khoa học – công nghệ, đổi mới sáng tạo, khởi nghiệp và tham gia cuộc Cách mạng công nghiệp lần thứ tư.<br>
+            Tính cách mạng được thể hiện qua truyền thống đấu tranh vì lợi ích của dân tộc và nhân dân, cũng như vai trò nòng cốt trong các phong trào hành động cách mạng do Đảng phát động.<br>
+            Đây là yếu tố giúp Đoàn giữ vai trò dẫn dắt thế hệ trẻ thích ứng với những biến đổi nhanh chóng của xã hội hiện đại.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub3-3')">➤ Mục 3.3. Tính quần chúng</button>
+    <div id="sub3-3" class="sub-content">
+        <div class="detail">
+            Đoàn là tổ chức rộng rãi của thanh niên, đại diện cho quyền và lợi ích hợp pháp, chính đáng của tuổi trẻ Việt Nam.<br>
+            Tính quần chúng thể hiện ở khả năng đoàn kết, tập hợp nhiều tầng lớp thanh niên khác nhau trong học tập, lao động, sản xuất và bảo vệ Tổ quốc.<br>
+            Các hoạt động của Đoàn luôn gắn với nhu cầu thực tiễn của thanh niên như việc làm, kỹ năng nghề nghiệp, chuyển đổi số, nâng cao đời sống văn hóa và tinh thần.<br>
+            Nhờ đó, Đoàn trở thành cầu nối quan trọng giữa Đảng, Nhà nước với thanh niên.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub3-4')">➤ Mục 3.4. Tính giáo dục</button>
+    <div id="sub3-4" class="sub-content">
+        <div class="detail">
+            Một trong những tính chất nổi bật của Đoàn là chức năng giáo dục thế hệ trẻ phát triển toàn diện về đạo đức, trí tuệ, thể chất và tinh thần trách nhiệm xã hội.<br>
+            Đoàn tổ chức nhiều phong trào nhằm rèn luyện bản lĩnh chính trị, lối sống đẹp, ý thức công dân và khát vọng cống hiến cho đất nước.<br>
+            Hoạt động giáo dục của Đoàn không chỉ diễn ra trong nhà trường mà còn thông qua thực tiễn xã hội, các chương trình tình nguyện, hoạt động cộng đồng và hợp tác quốc tế.<br>
+            Điều này góp phần hình thành lớp thanh niên vừa “hồng” vừa “chuyên”, đáp ứng yêu cầu phát triển bền vững của Việt Nam trong giai đoạn mới.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub3-5')">➤ Mục 3.5. Tính tổ chức và kỷ luật</button>
+    <div id="sub3-5" class="sub-content">
+        <div class="detail">
+            Đoàn hoạt động theo nguyên tắc tập trung dân chủ, bảo đảm sự thống nhất về ý chí và hành động trong toàn hệ thống tổ chức từ Trung ương đến cơ sở.<br>
+            Mỗi đoàn viên có trách nhiệm chấp hành Điều lệ Đoàn, tích cực tham gia sinh hoạt và góp phần xây dựng tổ chức ngày càng vững mạnh.<br>
+            Tính tổ chức và kỷ luật giúp Đoàn duy trì hiệu quả hoạt động, nâng cao năng lực lãnh đạo phong trào thanh niên và thích ứng với yêu cầu phát triển của xã hội hiện đại.<br>
+            Đây cũng là nền tảng để xây dựng lớp thanh niên có tác phong chuyên nghiệp, trách nhiệm và tinh thần cộng đồng cao.
+        </div>
+    </div>
+
+</div>
+
+    <!-- ===== MỤC 3 ===== -->
+<button class="main-btn" onclick="toggle('main4')">▶ Mục 4. Những chặng đường phát triển vẻ vang của Đoàn Thanh niên Cộng sản Hồ Chí Minh</button>
+<div id="main4" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub4-1')">➤ Mục 4.1: Giai đoạn hình thành và đấu tranh cách mạng (1931 – 1945)</button>
+    <div id="sub4-1" class="sub-content">
+        <div class="detail">
+            Ngày 26/3/1931 được chọn là ngày thành lập Đoàn Thanh niên Cộng sản Hồ Chí Minh.<br>
+            Trong thời kỳ này, tổ chức Đoàn mang nhiều tên gọi khác nhau như: Đoàn Thanh niên Cộng sản Đông Dương, Đoàn Thanh niên Dân chủ Đông Dương, Đoàn Thanh niên Phản đế Đông Dương… phù hợp với nhiệm vụ cách mạng từng giai đoạn.<br>
+            Đoàn viên thanh niên đã tích cực tham gia các phong trào đấu tranh chống thực dân, phong kiến; tiêu biểu là phong trào Xô Viết Nghệ Tĩnh (1930–1931).<br>
+            Lực lượng thanh niên giữ vai trò quan trọng trong việc xây dựng cơ sở cách mạng, tuyên truyền giác ngộ quần chúng và chuẩn bị lực lượng cho Tổng khởi nghĩa Tháng Tám năm 1945.<br>
+            Đây là giai đoạn đặt nền móng cho truyền thống yêu nước, tinh thần xung kích và lý tưởng cách mạng của thanh niên Việt Nam.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-2')">➤ Mục 4.2: Thanh niên trong kháng chiến chống thực dân Pháp (1945 – 1954)</button>
+    <div id="sub4-2" class="sub-content">
+        <div class="detail">
+            Sau Cách mạng Tháng Tám năm 1945, thanh niên cả nước hăng hái tham gia bảo vệ chính quyền non trẻ.<br>
+            Nhiều phong trào lớn được phát động như “Tuổi trẻ cảm tử cho Tổ quốc quyết sinh”, “Ba sẵn sàng”, góp phần huy động sức người sức của cho kháng chiến.<br>
+            Hàng triệu thanh niên lên đường nhập ngũ, tham gia dân công hỏa tuyến, mở đường, tải đạn, phục vụ chiến trường.<br>
+            Tuổi trẻ Việt Nam đã góp phần quan trọng làm nên thắng lợi lịch sử Điện Biên Phủ năm 1954, kết thúc cuộc kháng chiến chống thực dân Pháp.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-3')">➤ Mục 4.3: Thanh niên trong sự nghiệp xây dựng CNXH ở miền Bắc và đấu tranh thống nhất đất nước (1954 – 1975)</button>
+    <div id="sub4-3" class="sub-content">
+        <div class="detail">
+            Trong giai đoạn này, Đoàn Thanh niên Lao động Việt Nam (tên gọi thời kỳ đó) vừa tham gia xây dựng chủ nghĩa xã hội ở miền Bắc vừa chi viện cho miền Nam.<br>
+            Các phong trào tiêu biểu gồm “Ba sẵn sàng”, “Năm xung phong”, “Thanh niên tình nguyện vượt Trường Sơn đi cứu nước”.<br>
+            Hàng triệu đoàn viên thanh niên trực tiếp chiến đấu hoặc phục vụ chiến đấu trên các chiến trường ác liệt.<br>
+            Tuổi trẻ Việt Nam đã góp phần quan trọng vào Đại thắng mùa Xuân năm 1975, giải phóng miền Nam, thống nhất đất nước.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-4')">➤ Mục 4.4: Thanh niên trong thời kỳ khắc phục hậu quả chiến tranh và bảo vệ Tổ quốc (1975 – 1986)</button>
+    <div id="sub4-4" class="sub-content">
+        <div class="detail">
+            Sau khi đất nước thống nhất, Đoàn Thanh niên Cộng sản Hồ Chí Minh được củng cố và phát triển trên phạm vi cả nước.<br>
+            Thanh niên tích cực tham gia khôi phục kinh tế, xây dựng các vùng kinh tế mới, phát triển sản xuất và ổn định đời sống nhân dân.<br>
+            Nhiều đoàn viên tiếp tục lên đường bảo vệ biên giới Tây Nam và phía Bắc, giữ vững chủ quyền lãnh thổ quốc gia.<br>
+            Tinh thần xung kích của tuổi trẻ tiếp tục được khẳng định trong giai đoạn đất nước còn nhiều khó khăn.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-5')">➤ Mục 4.5: Thanh niên trong thời kỳ đổi mới và hội nhập (1986 – 2010)</button>
+    <div id="sub4-5" class="sub-content">
+        <div class="detail">
+            Thực hiện đường lối đổi mới của Đảng từ năm 1986, công tác Đoàn và phong trào thanh niên có nhiều chuyển biến mạnh mẽ.<br>
+            Các phong trào hành động cách mạng được triển khai rộng khắp như “Thanh niên lập nghiệp”, “Tuổi trẻ giữ nước”, “Thanh niên tình nguyện”.<br>
+            Thanh niên đi đầu trong học tập khoa học – công nghệ, phát triển kinh tế, xóa đói giảm nghèo và xây dựng cộng đồng.<br>
+            Vai trò của tổ chức Đoàn ngày càng được nâng cao trong việc bồi dưỡng thế hệ trẻ thời kỳ công nghiệp hóa, hiện đại hóa đất nước.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub4-6')">➤ Mục 4.6: Tuổi trẻ Việt Nam trong kỷ nguyên chuyển đổi số và phát triển đất nước (2010 – nay)</button>
+    <div id="sub4-6" class="sub-content">
+        <div class="detail">
+            Bước vào thế kỷ XXI, Đoàn Thanh niên Cộng sản Hồ Chí Minh tiếp tục đổi mới nội dung và phương thức hoạt động nhằm phù hợp với bối cảnh toàn cầu hóa và cách mạng công nghiệp 4.0.<br>
+            Các phong trào tiêu biểu như “Thanh niên tình nguyện”, “Tuổi trẻ sáng tạo”, “Tuổi trẻ xung kích bảo vệ Tổ quốc”, “Đồng hành với thanh niên lập thân, lập nghiệp” được triển khai sâu rộng.<br>
+            Thanh niên tích cực tham gia chuyển đổi số, khởi nghiệp đổi mới sáng tạo, nghiên cứu khoa học và hội nhập quốc tế.<br>
+            Tổ chức Đoàn cũng phát huy vai trò trong giáo dục lý tưởng cách mạng, đạo đức, lối sống văn hóa cho thế hệ trẻ; tham gia xây dựng nông thôn mới, đô thị văn minh và bảo vệ môi trường.<br>
+            Đến năm 2026, Đoàn Thanh niên Cộng sản Hồ Chí Minh tiếp tục là lực lượng dự bị tin cậy của Đảng, là trường học xã hội chủ nghĩa của thanh niên Việt Nam, góp phần xây dựng đất nước phát triển bền vững.
+        </div>
+    </div>
+
+</div>
+
+    <!-- ===== MỤC 3 ===== -->
+<button class="main-btn" onclick="toggle('main5')">▶ Mục 5. Những phẩm chất cần có của Thanh niên trong thời kỳ mới</button>
+<div id="main5" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub5-1')">➤ Mục 5.1: Bản lĩnh chính trị vững vàng, lý tưởng cách mạng rõ ràng</button>
+    <div id="sub5-1" class="sub-content">
+        <div class="detail">
+            Thanh niên Việt Nam trong thời kỳ mới cần có lập trường tư tưởng vững vàng, trung thành với mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội.<br>
+            Tin tưởng vào sự lãnh đạo của Đảng Cộng sản Việt Nam, chấp hành tốt chủ trương, đường lối của Đảng và chính sách, pháp luật của Nhà nước.<br>
+            Chủ động đấu tranh phản bác các quan điểm sai trái, thông tin xấu độc trên không gian mạng; không bị dao động trước các luận điệu xuyên tạc.<br>
+            Không ngừng rèn luyện lý tưởng sống đẹp, sống có trách nhiệm với bản thân, gia đình và xã hội.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub5-2')">➤ Mục 5.2: Đạo đức trong sáng, lối sống văn minh</button>
+    <div id="sub5-2" class="sub-content">
+        <div class="detail">
+            Thanh niên cần tích cực học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh.<br>
+            Sống trung thực, khiêm tốn, nghĩa tình; có tinh thần tương thân tương ái và ý thức vì cộng đồng.<br>
+            Xây dựng lối sống lành mạnh, tránh xa các tệ nạn xã hội; ứng xử văn minh cả trong đời thực và trên môi trường số.<br>
+            Giữ gìn và phát huy bản sắc văn hóa dân tộc, đồng thời tiếp thu có chọn lọc tinh hoa văn hóa nhân loại.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub5-3')">➤ Mục 5.3: Tri thức, kỹ năng và tinh thần học tập suốt đời</button>
+    <div id="sub5-3" class="sub-content">
+        <div class="detail">
+            Trong bối cảnh kinh tế tri thức và cuộc Cách mạng công nghiệp lần thứ tư, thanh niên cần không ngừng học tập để nâng cao trình độ chuyên môn, tay nghề và năng lực sáng tạo.<br>
+            Chủ động tiếp cận khoa học – công nghệ, chuyển đổi số, trí tuệ nhân tạo và các lĩnh vực mới của nền kinh tế hiện đại.<br>
+            Rèn luyện tư duy phản biện, khả năng thích nghi và kỹ năng làm việc trong môi trường quốc tế.<br>
+            Hình thành thói quen học tập suốt đời nhằm đáp ứng yêu cầu phát triển nhanh và bền vững của đất nước.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub5-4')">➤ Mục 5.4: Khát vọng cống hiến, tinh thần trách nhiệm với Tổ quốc</button>
+    <div id="sub5-4" class="sub-content">
+        <div class="detail">
+            Thanh niên cần nuôi dưỡng hoài bão lớn, khát vọng vươn lên góp phần xây dựng Việt Nam phát triển giàu mạnh, hùng cường.<br>
+            Sẵn sàng đảm nhận việc khó, việc mới; xung kích trong các phong trào tình nguyện, phát triển kinh tế – xã hội, bảo vệ môi trường và ứng phó với biến đổi khí hậu.<br>
+            Tích cực tham gia bảo vệ chủ quyền quốc gia, giữ gìn an ninh chính trị và trật tự an toàn xã hội.<br>
+            Đặt lợi ích của tập thể và quốc gia lên trên lợi ích cá nhân.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub5-5')">➤ Mục 5.5: Tinh thần đổi mới sáng tạo và hội nhập quốc tế</button>
+    <div id="sub5-5" class="sub-content">
+        <div class="detail">
+            Thanh niên cần mạnh dạn đổi mới tư duy, dám nghĩ, dám làm, dám chịu trách nhiệm.<br>
+            Thúc đẩy tinh thần khởi nghiệp, đổi mới sáng tạo, góp phần nâng cao năng lực cạnh tranh của nền kinh tế.<br>
+            Chủ động nâng cao ngoại ngữ, kỹ năng số và hiểu biết quốc tế để tự tin hội nhập.<br>
+            Trở thành cầu nối quảng bá hình ảnh Việt Nam ra thế giới, đồng thời học hỏi kinh nghiệm tiên tiến để phục vụ sự phát triển đất nước.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub5-6')">➤ Mục 5.6: Sức khỏe tốt và ý chí kiên cường</button>
+    <div id="sub5-6" class="sub-content">
+        <div class="detail">
+            Thanh niên cần chú trọng rèn luyện thể chất, nâng cao sức khỏe để đáp ứng yêu cầu học tập, lao động và bảo vệ Tổ quốc.<br>
+            Giữ vững tinh thần kiên trì, vượt khó, không ngại thử thách trong môi trường cạnh tranh ngày càng cao.<br>
+            Biết quản lý cảm xúc, cân bằng cuộc sống và duy trì tinh thần tích cực.<br>
+            Xây dựng tác phong chuyên nghiệp, kỷ luật và hiệu quả trong công việc.
+        </div>
+    </div>
+
+</div>
+
+    <!-- ===== MỤC 4 ===== -->
+<button class="main-btn" onclick="toggle('main6')">▶ Mục 6. Những nhiệm vụ của Thanh niên trong thời kỳ mới</button>
+<div id="main6" class="main-content">
+
+    <button class="sub-btn" onclick="toggle('sub6-1')">➤ Mục 6.1: Không ngừng học tập, nâng cao trình độ</button>
+    <div id="sub6-1" class="sub-content">
+        <div class="detail">
+            Thanh niên cần xác định học tập là nhiệm vụ hàng đầu để lập thân, lập nghiệp và đóng góp cho đất nước.<br>
+            Chủ động tiếp cận tri thức mới, đặc biệt trong các lĩnh vực khoa học – công nghệ, chuyển đổi số, trí tuệ nhân tạo và kinh tế xanh.<br>
+            Rèn luyện tư duy sáng tạo, khả năng thích nghi nhanh với sự thay đổi của thị trường lao động toàn cầu.<br>
+            Hình thành tinh thần học tập suốt đời nhằm đáp ứng yêu cầu phát triển đất nước trong giai đoạn mới.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-2')">➤ Mục 6.2: Rèn luyện đạo đức, lối sống và ý thức công dân</button>
+    <div id="sub6-2" class="sub-content">
+        <div class="detail">
+            Thanh niên cần tích cực học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh.<br>
+            Sống trung thực, trách nhiệm, tôn trọng pháp luật và có ý thức phục vụ cộng đồng.<br>
+            Chủ động đấu tranh chống các biểu hiện suy thoái đạo đức, lối sống thực dụng, thờ ơ trước các vấn đề xã hội.<br>
+            Xây dựng văn hóa ứng xử chuẩn mực cả trong đời sống thực và trên không gian mạng.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-3')">➤ Mục 6.3: Xung kích trong phát triển kinh tế – xã hội</button>
+    <div id="sub6-3" class="sub-content">
+        <div class="detail">
+            Thanh niên cần phát huy tinh thần tiên phong, đảm nhận những lĩnh vực mới, việc khó, việc cần sức trẻ.<br>
+            Tích cực tham gia lao động sản xuất, nâng cao năng suất và chất lượng công việc.<br>
+            Đẩy mạnh phong trào khởi nghiệp, đổi mới sáng tạo, góp phần xây dựng nền kinh tế độc lập, tự chủ và hội nhập sâu rộng.<br>
+            Tham gia các hoạt động tình nguyện vì cộng đồng, nhất là tại vùng sâu, vùng xa, khu vực khó khăn.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-4')">➤ Mục 6.4: Bảo vệ Tổ quốc và giữ vững ổn định xã hội</button>
+    <div id="sub6-4" class="sub-content">
+        <div class="detail">
+            Thanh niên có trách nhiệm sẵn sàng thực hiện nghĩa vụ quân sự và nghĩa vụ tham gia bảo vệ an ninh Tổ quốc.<br>
+            Nâng cao cảnh giác trước các âm mưu chống phá; tích cực bảo vệ nền tảng tư tưởng của Đảng.<br>
+            Góp phần giữ gìn trật tự an toàn xã hội, phòng chống tội phạm và tệ nạn.<br>
+            Tham gia xây dựng nền quốc phòng toàn dân và thế trận an ninh nhân dân vững mạnh.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-5')">➤ Mục 6.5: Chủ động hội nhập quốc tế</button>
+    <div id="sub6-5" class="sub-content">
+        <div class="detail">
+            Thanh niên cần nâng cao năng lực ngoại ngữ, kỹ năng số và hiểu biết pháp luật quốc tế.<br>
+            Tích cực giao lưu văn hóa, hợp tác học thuật và tham gia các diễn đàn thanh niên khu vực, toàn cầu.<br>
+            Vừa tiếp thu tinh hoa nhân loại, vừa giữ gìn bản sắc văn hóa dân tộc.<br>
+            Góp phần nâng cao vị thế và hình ảnh Việt Nam trên trường quốc tế.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-6')">➤ Mục 6.6: Tham gia xây dựng Đảng, Nhà nước và hệ thống chính trị</button>
+    <div id="sub6-6" class="sub-content">
+        <div class="detail">
+            Thanh niên cần tích cực tham gia góp ý xây dựng chủ trương, chính sách; phát huy quyền làm chủ của công dân.<br>
+            Phấn đấu trở thành đoàn viên ưu tú, đảng viên Đảng Cộng sản Việt Nam.<br>
+            Gương mẫu trong các phong trào thi đua yêu nước, đóng góp sáng kiến cải cách hành chính và chuyển đổi số quốc gia.<br>
+            Chung tay xây dựng hệ thống chính trị trong sạch, vững mạnh, hoạt động hiệu lực và hiệu quả.
+        </div>
+    </div>
+
+    <button class="sub-btn" onclick="toggle('sub6-7')">➤ Mục 6.7: Rèn luyện sức khỏe, phát triển toàn diện</button>
+    <div id="sub6-7" class="sub-content">
+        <div class="detail">
+            Thanh niên cần thường xuyên rèn luyện thể chất, nâng cao tầm vóc và thể lực Việt Nam.<br>
+            Quan tâm chăm sóc sức khỏe tinh thần, xây dựng lối sống tích cực, cân bằng.<br>
+            Phát triển toàn diện về “đức – trí – thể – mỹ”, hướng tới hình mẫu công dân hiện đại.<br>
+            Chuẩn bị tốt hành trang để thích ứng với môi trường làm việc cạnh tranh và biến động nhanh.
+        </div>
+    </div>
+
+</div>
+
+
+</div>
+
+<script>
+    function toggle(id) {
+        const el = document.getElementById(id);
+        el.style.display = (el.style.display === "block") ? "none" : "block";
+    }
+</script>
+
+</body>
+</html>
